@@ -1,0 +1,26 @@
+PASS  logged out: login screen shows
+PASS  after login: home screen with greeting
+PASS  new-auction form pre-filled with the template teams   [Karachi Kings, Lahore Qalandars, Islamabad United]
+PASS  create_room called with the right values   [{"purse":500000000,"teams":3}]
+PASS  room opens, host badge and Live tab
+PASS  Teams tab lists the 3 teams
+PASS  claim_team called and host now owns a team
+PASS  Players tab lists the 3 template players
+PASS  search filters the list (1 player)
+PASS  Start pressed: start_player called   [{"p_room":"r1","p_player":"p1_0","p_timer_sec":0}]
+PASS  Live tab shows LIVE player and 3 bid buttons   [Rs. 4.2 Cr | Rs. 4.35 Cr | Rs. 4.65 Cr]
+PASS  first bid button = the base price (no bids yet)   [Rs. 4.2 Cr]
+PASS  place_bid called with a number   [43500000]
+PASS  after bidding: "You hold the highest bid", buttons disabled
+PASS  Sold pressed: mark_sold called and SOLD shown
+PASS  Results tab: 1 player sold with the team name
+PASS  Manage tab shows the invite code and rules form   [ABC121]
+PASS  Save rules: set_room_rule sent for all 5 rules   [foreign_max=3, min_squad=15, reserve_per_slot=6000000, cooldown_sec=2, timer_reset_sec=10]
+PASS  logout returns to the login screen
+PASS  invite link while logged out: login screen mentions the code
+PASS  friend is taken into the room via join_room
+PASS  friend is a viewer and is offered the free teams   [Karachi Kings, Lahore Qalandars]
+PASS  friend sees NO host controls
+PASS  friend claims a team and gets the bid area
+
+24 passed, 0 failed
